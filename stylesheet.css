@@ -235,7 +235,7 @@ ul.news li .date {
 .pub {
   display: grid;
   grid-template-columns: 260px 1fr auto;
-  gap: 22px;
+  gap: 36px;
   align-items: start;
   padding: 16px 0;
   border-bottom: 1px solid var(--rule);
@@ -498,7 +498,7 @@ ul.news li .date {
   .profile-text h1 { font-size: 32px; }
   .topnav-inner { padding: 12px 18px; gap: 4px 14px; font-size: 13.5px; }
   .topnav .brand { width: 100%; margin-right: 0; margin-bottom: 2px; }
-  .pub { grid-template-columns: 1fr; gap: 12px; }
+  .pub { grid-template-columns: 1fr; gap: 16px; }
   .pub .thumb-wrap { max-width: 360px; }
   .pub .pub-year { display: none; }
   ul.news li { padding-left: 0; }
