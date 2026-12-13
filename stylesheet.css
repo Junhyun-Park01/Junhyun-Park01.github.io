@@ -281,6 +281,17 @@ ul.news li .date {
   font-size: 16px;
   line-height: 1.4;
 }
+/* [J1] / [C1] / [P1] labels, numbered per group */
+.pubs.numbered { counter-reset: pub; }
+.pubs.numbered .pub { counter-increment: pub; }
+.pubs.numbered .pub .title::before {
+  margin-right: 6px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.pubs.numbered[data-prefix="J"] .pub .title::before { content: "[J" counter(pub) "]"; }
+.pubs.numbered[data-prefix="C"] .pub .title::before { content: "[C" counter(pub) "]"; }
+.pubs.numbered[data-prefix="P"] .pub .title::before { content: "[P" counter(pub) "]"; }
 .pub .authors,
 .pub .line {
   font-size: 15px;
