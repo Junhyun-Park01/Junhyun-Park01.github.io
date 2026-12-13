@@ -167,13 +167,16 @@ section > h2 {
   border-bottom: 1px solid var(--rule);
 }
 section > h3 {
-  margin: 28px 0 10px;
-  font-size: 12.5px;
-  font-weight: 600;
+  margin: 44px 0 4px;
+  padding-bottom: 7px;
+  font-size: 15px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--muted);
+  letter-spacing: 0.08em;
+  color: var(--text-strong);
+  border-bottom: 2px solid var(--text-strong);
 }
+section > p + h3 { margin-top: 22px; }   /* first group sits close to the section title */
 
 /* ---------- lists ---------- */
 ul.news {
