@@ -256,6 +256,18 @@ ul.news li .date {
 .icon-badge.silver { color: #68707a; background: #eceef1; }
 .icon-badge.bronze { color: #9a5a2e; background: #f6e7da; }
 .icon-badge.blue   { color: var(--link); background: #e8eef8; }
+/* icon legend under a section title */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: -6px 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.legend-item { display: inline-flex; align-items: center; gap: 7px; }
+.legend .icon-badge { width: 22px; height: 22px; margin-top: 0; }
+.legend .icon-badge svg { width: 12px; height: 12px; }
 .thumb-wrap {
   position: relative;
   border: 1px solid var(--rule);
