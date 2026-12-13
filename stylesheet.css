@@ -220,11 +220,11 @@ ul.news li .date {
 .pub:last-child { border-bottom: none; }
 .pub.text-only { grid-template-columns: 1fr auto; }
 /* rows with an organization logo or an award icon in front */
-.pub.text-only.has-logo { grid-template-columns: 96px 1fr auto; gap: 24px; align-items: center; }
+.pub.text-only.has-logo { grid-template-columns: 132px 1fr auto; gap: 24px; align-items: center; }
 .pub.text-only.has-icon { grid-template-columns: 40px 1fr auto; gap: 18px; }
 .org-logo {
-  width: 96px;
-  height: 58px;
+  width: 132px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -526,9 +526,9 @@ ul.news li .date {
   .pub { grid-template-columns: 1fr; gap: 16px; }
   .pub .thumb-wrap { max-width: 300px; }
   .pub .pub-year { display: none; }
-  .pub.text-only.has-logo { grid-template-columns: 78px 1fr; gap: 16px; }
+  .pub.text-only.has-logo { grid-template-columns: 100px 1fr; gap: 16px; }
   .pub.text-only.has-icon { grid-template-columns: 40px 1fr; gap: 14px; }
-  .org-logo { width: 78px; height: 50px; padding: 6px 8px; }
+  .org-logo { width: 100px; height: 50px; padding: 6px 8px; }
   ul.news { columns: 1; }
   ul.news li { padding-left: 0; }
   ul.news li .date {
