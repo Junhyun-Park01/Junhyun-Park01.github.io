@@ -15,17 +15,15 @@ surgical robotics and medical AI.
 ## About
 
 A lightweight static site (plain HTML/CSS/JS, no build step) hosted on GitHub Pages.
-It lists publications, experience, education, awards, and a photos page.
+It lists publications, experience, education, and awards.
 
 ## Structure
 
 | Path | Description |
 |------|-------------|
 | `index.html` | Main page — profile, news, publications, experience, education, awards |
-| `photos.html` | Photo gallery |
 | `stylesheet.css` | Site styles (CV-aligned typography) |
 | `publication_images/` | Publication thumbnails and profile photo |
-| `life_images/` | Photos page images |
 | `data/` | CV PDF and other assets |
 
 ## Local preview
